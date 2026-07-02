@@ -1,0 +1,5 @@
+dataset/
+emotion_model.h5
+emotion_classes.npy
+__pycache__/
+*.pyc
